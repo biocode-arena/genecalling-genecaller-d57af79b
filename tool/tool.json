@@ -1,0 +1,11 @@
+{
+  "name": "genecaller",
+  "version": "1.0.0",
+  "description": "Self-training bacterial gene caller: order-2 codon Markov model over stop-to-stop ORFs with downstream-context stop-set inference.",
+  "execution_profiles": [
+    {
+      "device": "cpu",
+      "sequence_type": "dna"
+    }
+  ]
+}

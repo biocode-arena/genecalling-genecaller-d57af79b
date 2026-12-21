@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "d57af79b6f5707e6c49301ab6c2be129082cc35eded0e2b561572103605c92ef",
+  "bench": "genecalling",
+  "provenance": {
+    "backend": "opencode",
+    "cli_version": "opencode v2.5.1",
+    "context": "none",
+    "development_id": "20261221T001705192084_genecalling_opencode_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "99b79bf6046afe461b8d59a0c5f809017eb158437a61954b8ebd3c2b1afcb88d",
+    "mode": "agent",
+    "model": "local/glimmer_1_5",
+    "prompt_sha256": "061a314911638409fc4af4469e30b93a059767a4023999f87202a1c5a62be363",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "genecaller"
+}
